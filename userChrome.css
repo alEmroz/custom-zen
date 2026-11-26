@@ -1,0 +1,13 @@
+* {
+    font-family: "JetBrainsMonoNL NFM", sans-serif !important;
+    border-radius: 0 !important;
+}
+
+#zen-tabs-wrapper {
+    font-size: 1.125rem;
+}
+
+.urlbar-input-container {
+    font-size: 1.25rem;
+}
+

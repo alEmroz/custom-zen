@@ -1,0 +1,6 @@
+@-moz-document url-prefix("about:") {
+  * { 
+        font-family: "JetBrainsMonoNL NFM", sans-serif !important; 
+        border-radius: 0 !important;
+    }
+}
