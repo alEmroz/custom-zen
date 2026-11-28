@@ -1,6 +1,251 @@
 @-moz-document url-prefix("about:") {
-  * { 
-        font-family: "JetBrainsMonoNL NFM", sans-serif !important; 
+	body {
+		background-color: #1d2021 !important;
+		color: #ebdbb2 !important;
+	}
+
+    * { 
+        font-family: "JetBrainsMonoNL Nerd Font", sans-serif !important; 
         border-radius: 0 !important;
     }
+
+	button:hover, .button:hover {
+		background-color: #fabd2f !important;
+		color: #1d2021 !important;
+	}
+
+	* {
+		--text-color:							#ebdbb2 !important;
+		--text-color-deemphasized:				#a89984 !important;
+		--text-color-disabled:					#7c6f64 !important;
+		--color-accent-primary:					#fabd2f !important;
+		--color-accent-primary-hover:			#d79921 !important;
+		--color-accent-primary-active:			#b57614 !important;
+		--color-accent-primary-selected:		#fabd2f !important;
+		--color-accent-secondary:				#b8bb26 !important;
+		--color-accent-attention:				#8ec07c !important;
+	}
+
+	/* Tokens Firefox derives from accent/blue or hardcodes as rgb() */
+	* {
+		--link-color:							#83a598 !important;
+		--link-color-hover:						#8ec07c !important;
+		--link-color-active:					#8ec07c !important;
+		--link-color-visited:					#d3869b !important;
+
+		--focus-outline-color:					#fabd2f !important;
+		--border-color-selected:				#fabd2f !important;
+		--border-color-interactive:				#665c54 !important;
+		--border-color-interactive-hover:		#7c6f64 !important;
+		--border-color-interactive-active:		#928374 !important;
+		--border-color-interactive-disabled:	#504945 !important;
+		--border-color-error:					#fb4934 !important;
+		--background-color-list-item-hover:		#3c3836 !important;
+		--background-color-critical:			#3c1f1e !important;
+		--background-color-warning:				#3d2f14 !important;
+		--background-color-success:				#2c3016 !important;
+
+		--icon-color:							#ebdbb2 !important;
+		--icon-color-information:				#83a598 !important;
+		--icon-color-success:					#b8bb26 !important;
+		--icon-color-warning:					#fabd2f !important;
+		--icon-color-critical:					#fb4934 !important;
+		--icon-color-accent-primary-desaturated:#d79921 !important;
+
+		--button-text-color:					#ebdbb2 !important;
+		--button-text-color-hover:				#ebdbb2 !important;
+		--button-text-color-active:				#ebdbb2 !important;
+		--button-text-color-disabled:			#928374 !important;
+		--button-background-color:				#3c3836 !important;
+		--button-background-color-hover:		#504945 !important;
+		--button-background-color-active:		#665c54 !important;
+		--button-background-color-disabled:		#32302f !important;
+		--button-background-color-selected:		#504945 !important;
+
+		--button-background-color-primary:			#fabd2f !important;
+		--button-background-color-primary-hover:	#d79921 !important;
+		--button-background-color-primary-active:	#b57614 !important;
+		--button-background-color-primary-selected:	#b57614 !important;
+		--button-background-color-primary-disabled:	#7c6f64 !important;
+		--button-text-color-primary:				#1d2021 !important;
+		--button-text-color-primary-hover:			#1d2021 !important;
+		--button-text-color-primary-active:			#1d2021 !important;
+		--button-text-color-primary-selected:		#1d2021 !important;
+		--button-text-color-primary-disabled:		#3c3836 !important;
+
+		--button-background-color-destructive:			#fb4934 !important;
+		--button-background-color-destructive-hover:	#cc241d !important;
+		--button-background-color-destructive-active:	#9d0006 !important;
+		--button-background-color-destructive-selected:	#9d0006 !important;
+		--button-background-color-destructive-disabled:	#7c6f64 !important;
+		--button-text-color-destructive:				#1d2021 !important;
+		--button-text-color-destructive-hover:			#1d2021 !important;
+		--button-text-color-destructive-active:			#fbf1c7 !important;
+
+		--button-attention-dot-color:			#8ec07c !important;
+		--button-badge-background-color:		#8ec07c !important;
+		--toolbarbutton-icon-fill-attention:	#fabd2f !important;
+
+		--input-background-color:				#282828 !important;
+		--input-text-color:						#ebdbb2 !important;
+		--panel-background-color:				#282828 !important;
+		--panel-text-color:						#ebdbb2 !important;
+		--panel-border-color:					#3c3836 !important;
+		--panel-separator-color:				#504945 !important;
+		--popup-background-color:				#282828 !important;
+		--popup-border-color:					#504945 !important;
+		--sidebar-background-color:				#1d2021 !important;
+		--sidebar-text-color:					#ebdbb2 !important;
+		--toolbar-background-color:				#282828 !important;
+		--toolbar-text-color:					#ebdbb2 !important;
+		--toolbar-field-background-color:		#3c3836 !important;
+		--toolbar-field-background-color-focus:	#282828 !important;
+		--toolbar-field-border-color-focus:		#fabd2f !important;
+		--toolbox-background-color:				#1d2021 !important;
+		--card-border-color:					#3c3836 !important;
+		--table-header-text-color:				#1d2021 !important;
+	}
+
+	* {
+		--color-blue-0:  #83a598 !important;
+		--color-blue-10: #83a598 !important;
+		--color-blue-20: #83a598 !important;
+		--color-blue-30: #83a598 !important;
+		--color-blue-40: #83a598 !important;
+		--color-blue-50: #83a598 !important;
+		--color-blue-60: #83a598 !important;
+		--color-blue-70: #83a598 !important;
+		--color-blue-80: #83a598 !important;
+		--color-blue-90: #83a598 !important;
+		--color-cyan-0:  #8ec07c !important;
+		--color-cyan-10: #8ec07c !important;
+		--color-cyan-20: #8ec07c !important;
+		--color-cyan-30: #8ec07c !important;
+		--color-cyan-40: #8ec07c !important;
+		--color-cyan-50: #8ec07c !important;
+		--color-cyan-60: #8ec07c !important;
+		--color-cyan-70: #8ec07c !important;
+		--color-cyan-80: #8ec07c !important;
+		--color-cyan-90: #8ec07c !important;
+		--color-gray-0:  #fbf1c7 !important;
+		--color-gray-05: #f2e5bc !important;
+		--color-gray-10: #ebdbb2 !important;
+		--color-gray-15: #d5c4a1 !important;
+		--color-gray-20: #bdae93 !important;
+		--color-gray-25: #a89984 !important;
+		--color-gray-30: #928374 !important;
+		--color-gray-35: #7c6f64 !important;
+		--color-gray-40: #665c54 !important;
+		--color-gray-45: #504945 !important;
+		--color-gray-50: #3c3836 !important;
+		--color-gray-55: #32302f !important;
+		--color-gray-60: #282828 !important;
+		--color-gray-65: #1d2021 !important;
+		--color-gray-70: #191b1c !important;
+		--color-gray-75: #161819 !important;
+		--color-gray-80: #141617 !important;
+		--color-gray-85: #121415 !important;
+		--color-gray-90: #101213 !important;
+		--color-green-0:  #b8bb26 !important;
+		--color-green-10: #b8bb26 !important;
+		--color-green-20: #b8bb26 !important;
+		--color-green-30: #b8bb26 !important;
+		--color-green-40: #b8bb26 !important;
+		--color-green-50: #b8bb26 !important;
+		--color-green-60: #b8bb26 !important;
+		--color-green-70: #b8bb26 !important;
+		--color-green-80: #b8bb26 !important;
+		--color-green-90: #b8bb26 !important;
+		--color-orange-0:  #fe8019 !important;
+		--color-orange-10: #fe8019 !important;
+		--color-orange-20: #fe8019 !important;
+		--color-orange-30: #fe8019 !important;
+		--color-orange-40: #fe8019 !important;
+		--color-orange-50: #fe8019 !important;
+		--color-orange-60: #fe8019 !important;
+		--color-orange-70: #fe8019 !important;
+		--color-orange-80: #fe8019 !important;
+		--color-orange-90: #fe8019 !important;
+		--color-pink-0:  #d3869b !important;
+		--color-pink-10: #d3869b !important;
+		--color-pink-20: #d3869b !important;
+		--color-pink-30: #d3869b !important;
+		--color-pink-40: #d3869b !important;
+		--color-pink-50: #d3869b !important;
+		--color-pink-60: #d3869b !important;
+		--color-pink-70: #d3869b !important;
+		--color-pink-80: #d3869b !important;
+		--color-pink-90: #d3869b !important;
+		--color-purple-0:  #d3869b !important;
+		--color-purple-10: #d3869b !important;
+		--color-purple-20: #d3869b !important;
+		--color-purple-30: #d3869b !important;
+		--color-purple-40: #d3869b !important;
+		--color-purple-50: #d3869b !important;
+		--color-purple-60: #d3869b !important;
+		--color-purple-70: #d3869b !important;
+		--color-purple-80: #d3869b !important;
+		--color-purple-90: #d3869b !important;
+		--color-red-0:  #fb4934 !important;
+		--color-red-10: #fb4934 !important;
+		--color-red-20: #fb4934 !important;
+		--color-red-30: #fb4934 !important;
+		--color-red-40: #fb4934 !important;
+		--color-red-50: #fb4934 !important;
+		--color-red-60: #fb4934 !important;
+		--color-red-70: #fb4934 !important;
+		--color-red-80: #fb4934 !important;
+		--color-red-90: #fb4934 !important;
+		--color-violet-0:  #d3869b !important;
+		--color-violet-10: #d3869b !important;
+		--color-violet-20: #d3869b !important;
+		--color-violet-30: #d3869b !important;
+		--color-violet-40: #d3869b !important;
+		--color-violet-50: #d3869b !important;
+		--color-violet-60: #d3869b !important;
+		--color-violet-70: #d3869b !important;
+		--color-violet-80: #d3869b !important;
+		--color-violet-90: #d3869b !important;
+		--color-violet-desaturated-0:  #b16286 !important;
+		--color-violet-desaturated-10: #b16286 !important;
+		--color-violet-desaturated-20: #b16286 !important;
+		--color-violet-desaturated-30: #b16286 !important;
+		--color-violet-desaturated-40: #b16286 !important;
+		--color-violet-desaturated-50: #b16286 !important;
+		--color-violet-desaturated-60: #b16286 !important;
+		--color-violet-desaturated-70: #b16286 !important;
+		--color-violet-desaturated-80: #b16286 !important;
+		--color-violet-desaturated-90: #b16286 !important;
+		--color-yellow-0:  #fabd2f !important;
+		--color-yellow-10: #fabd2f !important;
+		--color-yellow-20: #fabd2f !important;
+		--color-yellow-30: #fabd2f !important;
+		--color-yellow-40: #fabd2f !important;
+		--color-yellow-50: #fabd2f !important;
+		--color-yellow-60: #fabd2f !important;
+		--color-yellow-70: #fabd2f !important;
+		--color-yellow-80: #fabd2f !important;
+		--color-yellow-90: #fabd2f !important;
+	}
+
+	* {
+		--background-color-box:					#282828 !important;
+		--background-color-box-info:			#282828 !important;
+		--background-color-information:		    #3c3836 !important;
+		--background-color-canvas:				#1d2021 !important;
+		--border-color:							#3c3836 !important;
+		--border-color-deemphasized:			#504945 !important;
+		--button-background-color-muted:		#3c3836 !important;
+		--button-text-color-ghost-disabled:		#928374 !important;
+		--button-border:						2px solid var(--border-color) !important;
+		--table-row-background-color-alternate:	#282828 !important;
+		--text-color-accent-primary-selected:	var(--text-color) !important;
+	}
+
+	* {
+		--table-background-color:			var(--background-color-box) !important;
+		--table-border-color:				var(--border-color) !important;
+		--table-header-background-color:	var(--color-accent-primary) !important;
+		--table-row-background-color:		var(--background-color-canvas) !important;
+	}
 }
